@@ -1,0 +1,3484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alon Askarov — Play48 First 90 Days Strategic Plan</title>
+  <meta name="description" content="First 90 Days Strategic Plan for Play48 by Alon Askarov, Product Manager & Game Producer. Fast slot game delivery and scalable studio operations." />
+  <meta property="og:title" content="Play48 — First 90 Days Strategic Plan" />
+  <meta property="og:description" content="Fast slot game delivery. Scalable studio operations. Strategic plan by Alon Askarov." />
+  <meta property="og:type" content="website" />
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --surface-warm: #F0EDE6;
+      --surface-card: #FFFFFF;
+      --border: #E6E2DA;
+      --border-strong: #D6D3CD;
+      --ink: #141210;
+      --ink-secondary: #44403C;
+      --ink-muted: #57534E;
+      --accent: #EB5E28;
+      --accent-hover: #D24D1A;
+      --accent-soft: #FFF0EA;
+      --success: #4A8B3C;
+      --success-soft: #EDF6EB;
+      --plc-discovery: #D9822B;
+      --plc-discovery-soft: #FEF3E6;
+      --plc-planning: #57534E;
+      --plc-planning-soft: #F0EDE6;
+      --plc-execution: #EB5E28;
+      --plc-execution-soft: #FFF0EA;
+      --plc-evaluation: #4A8B3C;
+      --plc-evaluation-soft: #EDF6EB;
+      --shadow-sm: 0 1px 2px rgba(20, 18, 16, 0.04), 0 1px 3px rgba(20, 18, 16, 0.03);
+      --shadow-md: 0 8px 24px -4px rgba(20, 18, 16, 0.07), 0 2px 6px -1px rgba(20, 18, 16, 0.04);
+      --shadow-lg: 0 20px 40px -12px rgba(20, 18, 16, 0.12);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --max-w: 1120px;
+      --nav-h: 64px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Reading progress bar */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: transparent;
+      z-index: 100;
+      pointer-events: none;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--accent);
+      transition: width 120ms ease-out;
+    }
+
+    /* Header / Sticky Nav */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: rgba(250, 249, 246, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+      height: var(--nav-h);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      height: 28px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      display: inline-flex;
+      align-items: center;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      text-decoration: none;
+      transition: color 150ms ease, background-color 150ms ease;
+      white-space: nowrap;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--ink);
+      background: var(--surface-warm);
+    }
+
+    .nav-links a.active {
+      font-weight: 600;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface-warm);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+
+    .mode-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .mode-btn[aria-pressed="true"] {
+      background: var(--surface-card);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .icon-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-card);
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: border-color 150ms ease, background-color 150ms ease, color 150ms ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--border-strong);
+      background: var(--surface-warm);
+      color: var(--ink);
+    }
+
+    /* Mobile secondary nav strip */
+    .mobile-nav-strip {
+      display: none;
+      border-top: 1px solid var(--border);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      padding: 8px 16px;
+      gap: 6px;
+      background: rgba(250, 249, 246, 0.96);
+    }
+
+    .mobile-nav-strip::-webkit-scrollbar {
+      display: none;
+    }
+
+    .mobile-nav-strip a {
+      flex-shrink: 0;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      text-decoration: none;
+      transition: background-color 150ms ease, color 150ms ease;
+    }
+
+    .mobile-nav-strip a.active {
+      background: var(--surface-warm);
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    /* Layout Container */
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section.plan-section {
+      padding: clamp(56px, 8vw, 96px) 0;
+      scroll-margin-top: calc(var(--nav-h) + 12px);
+    }
+
+    section.plan-section + section.plan-section {
+      border-top: 1px solid var(--border);
+    }
+
+    .section-head-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 12px 0;
+    }
+
+    .section-title {
+      font-size: clamp(28px, 4.2vw, 42px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.12;
+      color: var(--ink);
+      margin: 0 0 14px 0;
+    }
+
+    .section-subtitle {
+      font-size: clamp(15px, 1.8vw, 18px);
+      color: var(--ink-muted);
+      max-width: 640px;
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Hero Section */
+    .hero-section {
+      padding: clamp(56px, 9vw, 112px) 0 clamp(48px, 7vw, 88px);
+      background: linear-gradient(180deg, #FFFFFF 0%, var(--bg) 100%);
+    }
+
+    .hero-logo {
+      height: clamp(36px, 5vw, 48px);
+      width: auto;
+      display: block;
+      margin-bottom: clamp(28px, 4vw, 40px);
+    }
+
+    .hero-title {
+      font-size: clamp(36px, 6.2vw, 64px);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.06;
+      color: var(--ink);
+      margin: 0 0 20px 0;
+      max-width: 820px;
+    }
+
+    .hero-lead {
+      font-size: clamp(18px, 2.4vw, 24px);
+      font-weight: 400;
+      color: var(--ink-secondary);
+      margin: 0 0 36px 0;
+      max-width: 640px;
+      line-height: 1.45;
+    }
+
+    .accent-rule {
+      width: 56px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--accent);
+      margin-bottom: 24px;
+    }
+
+    .hero-meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .author-block {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .author-name {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .author-role {
+      font-size: 14px;
+      color: var(--ink-muted);
+    }
+
+    .hero-cta-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #FFFFFF;
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--ink);
+      cursor: pointer;
+      transition: background-color 150ms ease, transform 150ms ease;
+    }
+
+    .btn-primary:hover {
+      background: #292524;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: var(--surface-card);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 600;
+      text-decoration: none;
+      border: 1px solid var(--border-strong);
+      cursor: pointer;
+      transition: background-color 150ms ease, border-color 150ms ease, transform 150ms ease;
+    }
+
+    .btn-secondary:hover {
+      background: var(--surface-warm);
+      transform: translateY(-1px);
+    }
+
+    /* Hero At-a-Glance Summary Bar */
+    .glance-strip {
+      margin-top: clamp(40px, 6vw, 64px);
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .glance-item {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding: 18px 20px;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      text-decoration: none;
+      color: inherit;
+      box-shadow: var(--shadow-sm);
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+
+    .glance-item:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .glance-value {
+      font-size: clamp(22px, 2.8vw, 28px);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .glance-value.accent {
+      color: var(--accent);
+    }
+
+    .glance-label {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+    }
+
+    /* ======================================================
+       SECTION 2: INTERACTIVE PAIN POINTS & SOLUTIONS
+       ====================================================== */
+    .reveal-all-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-card);
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
+    }
+
+    .reveal-all-btn:hover {
+      background: var(--surface-warm);
+      color: var(--ink);
+    }
+
+    .ps-header-row {
+      display: grid;
+      grid-template-columns: 1fr 64px 1fr;
+      align-items: end;
+      gap: 16px;
+      margin-top: 32px;
+      margin-bottom: 14px;
+    }
+
+    .ps-col-label {
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+      padding-left: 4px;
+    }
+
+    .ps-col-label.solution {
+      color: var(--accent);
+    }
+
+    .ps-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .ps-pair {
+      display: grid;
+      grid-template-columns: 1fr 64px 1fr;
+      align-items: stretch;
+      gap: 16px;
+    }
+
+    .ps-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 22px 24px;
+      border-radius: var(--radius-md);
+      height: 100%;
+    }
+
+    .ps-card.problem {
+      background: var(--surface-warm);
+      border: 1px solid rgba(214, 211, 205, 0.7);
+      cursor: pointer;
+      transition: border-color 180ms ease, background-color 180ms ease;
+    }
+
+    .ps-card.problem:hover {
+      border-color: var(--border-strong);
+      background: #ECE8DF;
+    }
+
+    /* Solution slot container for smooth slide & appear */
+    .ps-solution-slot {
+      position: relative;
+      display: flex;
+      align-items: stretch;
+      min-height: 112px;
+    }
+
+    .ps-solution-placeholder {
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-md);
+      border: 1.5px dashed var(--border-strong);
+      background: rgba(255, 255, 255, 0.45);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      color: var(--ink-muted);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: opacity 220ms ease, border-color 180ms ease, color 180ms ease, background-color 180ms ease;
+    }
+
+    .ps-solution-placeholder:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: rgba(255, 240, 234, 0.45);
+    }
+
+    .ps-card.solution {
+      width: 100%;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+      opacity: 0;
+      transform: translateX(-28px) scale(0.98);
+      pointer-events: none;
+      transition: opacity 360ms cubic-bezier(0.22, 1, 0.36, 1),
+                  transform 400ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 200ms ease,
+                  box-shadow 200ms ease;
+    }
+
+    .ps-pair.revealed .ps-solution-placeholder {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .ps-pair.revealed .ps-card.solution {
+      opacity: 1;
+      transform: translateX(0) scale(1);
+      pointer-events: auto;
+    }
+
+    /* Inviting Arrow Button */
+    .ps-arrow-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ps-arrow-btn {
+      appearance: none;
+      position: relative;
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      border: 1.5px solid rgba(235, 94, 40, 0.35);
+      background: var(--accent-soft);
+      color: var(--accent);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(235, 94, 40, 0.14);
+      transition: background-color 200ms ease, color 200ms ease, border-color 200ms ease, transform 200ms ease, box-shadow 200ms ease;
+    }
+
+    .ps-arrow-btn svg {
+      width: 20px;
+      height: 20px;
+      transition: transform 240ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Gentle inviting nudge when unrevealed */
+    .ps-pair:not(.revealed) .ps-arrow-btn {
+      animation: arrowInvite 2.2s ease-in-out infinite;
+    }
+
+    .ps-pair:not(.revealed) .ps-arrow-btn:hover {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+      box-shadow: 0 8px 20px rgba(235, 94, 40, 0.28);
+      animation: none;
+      transform: translateX(3px) scale(1.06);
+    }
+
+    .ps-pair.revealed .ps-arrow-btn {
+      background: var(--accent);
+      color: #FFFFFF;
+      border-color: var(--accent);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .ps-pair.revealed .ps-arrow-btn:hover {
+      background: var(--accent-hover);
+      transform: scale(1.04);
+    }
+
+    @keyframes arrowInvite {
+      0%, 100% { transform: translateX(0); box-shadow: 0 4px 12px rgba(235, 94, 40, 0.14); }
+      45% { transform: translateX(5px); box-shadow: 0 6px 18px rgba(235, 94, 40, 0.28); }
+      70% { transform: translateX(0); box-shadow: 0 4px 12px rgba(235, 94, 40, 0.14); }
+    }
+
+    .ps-badge {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-size: 13.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ps-badge.num {
+      background: var(--surface-card);
+      color: var(--ink);
+      border: 1px solid var(--border);
+    }
+
+    .ps-badge.check {
+      background: var(--success-soft);
+      color: var(--success);
+    }
+
+    .ps-card h3 {
+      margin: 0 0 6px 0;
+      font-size: 17px;
+      font-weight: 700;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      line-height: 1.3;
+    }
+
+    .ps-card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+    }
+
+    .mobile-card-tag {
+      display: none;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .mobile-card-tag.problem { color: var(--ink-muted); }
+    .mobile-card-tag.solution { color: var(--accent); }
+
+    /* ======================================================
+       SECTION 3: INTERACTIVE 90-DAY EXECUTION ROADMAP
+       ====================================================== */
+    .roadmap-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .phase-pills {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 4px;
+      background: var(--surface-warm);
+      padding: 4px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+    }
+
+    .phase-pill {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+    }
+
+    .phase-pill:hover { color: var(--ink); }
+
+    .phase-pill[aria-pressed="true"] {
+      background: var(--surface-card);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .roadmap-hint {
+      font-size: 13px;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    /* Interactive Timeline Track */
+    .timeline-track-wrap {
+      position: relative;
+      margin: 30px 0 28px;
+      padding: 0 18px;
+    }
+
+    .timeline-rail {
+      position: relative;
+      height: 5px;
+      background: var(--border-strong);
+      border-radius: 999px;
+    }
+
+    .timeline-progress {
+      position: absolute;
+      top: 0;
+      left: 0;
+      height: 100%;
+      width: 50%;
+      background: var(--accent);
+      border-radius: 999px;
+      transition: width 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .timeline-nodes {
+      position: relative;
+      display: flex;
+      justify-content: space-between;
+      margin-top: -13px;
+    }
+
+    .timeline-node-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      cursor: pointer;
+      padding: 0;
+      color: var(--ink-muted);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      transition: color 180ms ease;
+    }
+
+    .timeline-node-dot {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      border: 3px solid var(--bg);
+      background: var(--ink);
+      transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), background-color 200ms ease, box-shadow 200ms ease;
+    }
+
+    .timeline-node-btn.reached .timeline-node-dot {
+      background: var(--accent);
+    }
+
+    .timeline-node-btn.active {
+      color: var(--accent);
+    }
+
+    .timeline-node-btn.active .timeline-node-dot {
+      background: var(--accent);
+      transform: scale(1.3);
+      box-shadow: 0 0 0 5px var(--accent-soft);
+    }
+
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+      align-items: stretch;
+    }
+
+    /* Focused single-phase mode: pops the selected phase right under the timeline with 3 side-by-side milestones */
+    .roadmap-grid.single-phase {
+      grid-template-columns: 1fr;
+    }
+
+    .roadmap-grid.single-phase .phase-card:not(.highlighted) {
+      display: none;
+    }
+
+    .roadmap-grid.single-phase .phase-card.highlighted {
+      transform: none;
+      animation: stageRise 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .roadmap-grid.single-phase .phase-bullets {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @keyframes stageRise {
+      from { opacity: 0; transform: translateY(10px) scale(0.99); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* Milestone Spotlight Drawer directly under the timeline */
+    .milestone-spotlight {
+      display: none;
+      margin: 0 0 18px 0;
+      padding: 18px 22px;
+      border-radius: var(--radius-md);
+      background: var(--ink);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-lg);
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      animation: stageRise 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .milestone-spotlight.open {
+      display: flex;
+      flex-wrap: wrap;
+    }
+
+    .spotlight-body {
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .spotlight-meta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #FFB293;
+      margin-bottom: 6px;
+    }
+
+    .spotlight-title {
+      font-size: 18px;
+      font-weight: 800;
+      color: #FFFFFF;
+      margin: 0 0 4px 0;
+      line-height: 1.3;
+    }
+
+    .spotlight-desc {
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.84);
+      margin: 0 0 8px 0;
+      line-height: 1.45;
+    }
+
+    .spotlight-deliverable {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #A7F3A0;
+      background: rgba(74, 139, 60, 0.22);
+      border: 1px solid rgba(167, 243, 160, 0.28);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .spotlight-actions {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
+    .spotlight-btn {
+      appearance: none;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      background: rgba(255, 255, 255, 0.08);
+      color: #FFFFFF;
+      height: 34px;
+      min-width: 34px;
+      padding: 0 10px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 150ms ease, border-color 150ms ease;
+    }
+
+    .spotlight-btn:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .phase-card {
+      background: var(--surface-card);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      cursor: pointer;
+      transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1),
+                  box-shadow 300ms ease,
+                  border-color 220ms ease,
+                  opacity 260ms ease;
+    }
+
+    .phase-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .phase-card.dimmed {
+      opacity: 0.42;
+      transform: scale(0.98);
+    }
+
+    .phase-card.highlighted {
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .phase-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .phase-window {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0;
+    }
+
+    .phase-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface-warm);
+      color: var(--ink-muted);
+      transition: background-color 200ms ease, color 200ms ease;
+    }
+
+    .phase-card.highlighted .phase-badge {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .phase-card h3 {
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 0 0 18px 0;
+      line-height: 1.25;
+    }
+
+    .phase-bullets {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .milestone-item {
+      position: relative;
+      padding: 14px 14px 14px 30px;
+      border-radius: 12px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--ink-secondary);
+      line-height: 1.5;
+      cursor: pointer;
+      transition: background-color 200ms ease, border-color 200ms ease, transform 240ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 200ms ease;
+    }
+
+    .milestone-item:hover {
+      border-color: var(--accent);
+      background: #FFFBF8;
+      transform: translateY(-2px);
+    }
+
+    .milestone-item.selected-milestone {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: 0 6px 16px rgba(235, 94, 40, 0.14);
+    }
+
+    .milestone-item::before {
+      content: "";
+      position: absolute;
+      left: 13px;
+      top: 21px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      transition: transform 220ms ease;
+    }
+
+    .milestone-item strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    .milestone-outcome {
+      display: block;
+      margin-top: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      max-height: 0;
+      opacity: 0;
+      overflow: hidden;
+      transition: max-height 300ms ease, opacity 260ms ease, margin-top 260ms ease;
+    }
+
+    /* Pop-up & highlight effect when a phase is selected */
+    .phase-card.highlighted .milestone-item {
+      background: #FFFBF8;
+      border-color: rgba(235, 94, 40, 0.24);
+      box-shadow: 0 4px 12px rgba(235, 94, 40, 0.06);
+      animation: milestonePop 380ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    .phase-card.highlighted .milestone-item.selected-milestone {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+    }
+
+    .phase-card.highlighted .milestone-item:nth-child(1) { animation-delay: 30ms; }
+    .phase-card.highlighted .milestone-item:nth-child(2) { animation-delay: 100ms; }
+    .phase-card.highlighted .milestone-item:nth-child(3) { animation-delay: 170ms; }
+
+    .phase-card.highlighted .milestone-item::before {
+      transform: scale(1.25);
+    }
+
+    .phase-card.highlighted .milestone-outcome {
+      max-height: 48px;
+      opacity: 1;
+    }
+
+    @keyframes milestonePop {
+      0% { opacity: 0.4; transform: translateY(10px) scale(0.97); }
+      65% { opacity: 1; transform: translateY(-2px) scale(1.01); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    /* ======================================================
+       SECTION 4: MEASURABLE IMPACT & INTERACTIVE GRAPHS
+       ====================================================== */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 36px;
+      margin-bottom: 36px;
+    }
+
+    .kpi-block {
+      padding: 8px 4px;
+    }
+
+    .kpi-number {
+      font-size: clamp(36px, 4.8vw, 52px);
+      font-weight: 800;
+      letter-spacing: -0.035em;
+      line-height: 1.05;
+      color: var(--ink);
+      margin: 0 0 10px 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .kpi-number.accent { color: var(--accent); }
+
+    .kpi-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0 0 6px 0;
+    }
+
+    .kpi-desc {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* Visual Charts Stack */
+    .charts-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+      margin-bottom: 36px;
+    }
+
+    .viz-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 26px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .viz-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .viz-eyebrow {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 4px 0;
+    }
+
+    .viz-title {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 0 0 4px 0;
+    }
+
+    .viz-desc {
+      font-size: 14px;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    /* Chart 1: Cycle Time Reduction */
+    .cycle-readout {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 14px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(235, 94, 40, 0.22);
+      font-size: 13.5px;
+      color: var(--ink);
+    }
+
+    .cycle-readout strong {
+      color: var(--accent);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .chart-svg-wrap {
+      width: 100%;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .cycle-svg {
+      width: 100%;
+      min-width: 520px;
+      height: auto;
+      display: block;
+    }
+
+    .cycle-point {
+      cursor: pointer;
+      transition: transform 180ms ease;
+    }
+
+    .cycle-point circle.outer {
+      transition: r 180ms ease, fill-opacity 180ms ease;
+    }
+
+    .cycle-point.active circle.outer {
+      fill-opacity: 0.22;
+    }
+
+    .cycle-milestone-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .cycle-step-btn {
+      appearance: none;
+      text-align: left;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 160ms ease, background-color 160ms ease, transform 160ms ease;
+    }
+
+    .cycle-step-btn:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-1px);
+    }
+
+    .cycle-step-btn.active {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .cycle-step-top {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .cycle-step-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .cycle-step-days {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cycle-step-btn.active .cycle-step-days {
+      color: var(--accent);
+    }
+
+    .cycle-step-note {
+      font-size: 12.5px;
+      color: var(--ink-secondary);
+      line-height: 1.4;
+      margin: 0;
+    }
+
+    /* Chart 2: Parallel PLC Gantt Chart */
+    .plc-legend {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .plc-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+    }
+
+    .plc-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 3px;
+      flex-shrink: 0;
+    }
+
+    .gantt-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      margin-bottom: 16px;
+    }
+
+    .week-selector {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .week-selector-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      margin-right: 4px;
+    }
+
+    .week-btn {
+      appearance: none;
+      border: 1px solid var(--border);
+      background: var(--surface-card);
+      color: var(--ink-secondary);
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-variant-numeric: tabular-nums;
+      transition: all 140ms ease;
+    }
+
+    .week-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--ink);
+    }
+
+    .week-btn.active {
+      background: var(--ink);
+      color: #FFFFFF;
+      border-color: var(--ink);
+    }
+
+    .snapshot-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .snapshot-chip {
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface-card);
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    .snapshot-track {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .snapshot-game {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .snapshot-stage {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      font-weight: 700;
+      margin-top: 2px;
+    }
+
+    .gantt-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 4px;
+    }
+
+    .gantt-grid {
+      min-width: 680px;
+      display: grid;
+      grid-template-columns: 112px repeat(12, minmax(0, 1fr));
+      gap: 4px;
+      align-items: center;
+      position: relative;
+    }
+
+    .gantt-head-cell {
+      text-align: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      padding: 6px 2px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+
+    .gantt-head-cell:hover {
+      background: var(--surface-warm);
+      color: var(--ink);
+    }
+
+    .gantt-head-cell.active-week {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .gantt-track-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--ink);
+      padding: 8px 6px 8px 0;
+      line-height: 1.25;
+    }
+
+    .gantt-track-sub {
+      display: block;
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-muted);
+    }
+
+    .gantt-cell {
+      height: 36px;
+      border-radius: 7px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      cursor: pointer;
+      transition: transform 140ms ease, opacity 140ms ease, box-shadow 140ms ease;
+      position: relative;
+    }
+
+    .gantt-cell.empty {
+      background: var(--bg);
+      cursor: default;
+    }
+
+    .gantt-cell.stage-discovery {
+      background: var(--plc-discovery-soft);
+      color: #9A5513;
+      border: 1px solid rgba(217, 130, 43, 0.35);
+    }
+
+    .gantt-cell.stage-planning {
+      background: var(--plc-planning-soft);
+      color: #3F3B37;
+      border: 1px solid rgba(87, 83, 78, 0.28);
+    }
+
+    .gantt-cell.stage-execution {
+      background: var(--plc-execution);
+      color: #FFFFFF;
+      border: 1px solid var(--accent);
+    }
+
+    .gantt-cell.stage-evaluation {
+      background: var(--plc-evaluation-soft);
+      color: #2E6424;
+      border: 1px solid rgba(74, 139, 60, 0.35);
+    }
+
+    .gantt-cell.active-col {
+      box-shadow: 0 0 0 2px var(--ink);
+      transform: scale(1.04);
+      z-index: 2;
+    }
+
+    .gantt-cell:not(.empty):not(.active-col) {
+      opacity: 0.84;
+    }
+
+    .gantt-cell:not(.empty):hover {
+      opacity: 1;
+      transform: scale(1.04);
+    }
+
+    /* Chart 3: Playbook Build Progression */
+    .playbook-meter-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 210px;
+    }
+
+    .playbook-meter-bar {
+      flex: 1;
+      height: 10px;
+      background: var(--surface-warm);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .playbook-meter-fill {
+      height: 100%;
+      width: 100%;
+      background: var(--accent);
+      border-radius: 999px;
+      transition: width 360ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .playbook-meter-pct {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+      min-width: 42px;
+      text-align: right;
+    }
+
+    .playbook-flow {
+      display: grid;
+      grid-template-columns: 1fr 28px 1fr 28px 1fr;
+      gap: 10px;
+      align-items: stretch;
+    }
+
+    .pb-stage {
+      background: var(--bg);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 200ms ease, border-color 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
+    }
+
+    .pb-stage:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .pb-stage.active {
+      background: #FFFBF8;
+      border-color: var(--accent);
+      box-shadow: var(--shadow-md);
+    }
+
+    .pb-stage-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .pb-days {
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .pb-step-tag {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+    }
+
+    .pb-stage h4 {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+
+    .pb-bricks {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 2px;
+    }
+
+    .pb-brick {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 10px;
+      border-radius: 9px;
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink-secondary);
+      transition: border-color 180ms ease, transform 180ms ease;
+    }
+
+    .pb-stage.active .pb-brick {
+      border-color: rgba(235, 94, 40, 0.25);
+      color: var(--ink);
+    }
+
+    .pb-brick-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .pb-stage-output {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border-strong);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--success);
+    }
+
+    .pb-connector {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+    }
+
+    .pb-banner {
+      margin-top: 16px;
+      padding: 14px 18px;
+      border-radius: 14px;
+      background: var(--ink);
+      color: #FFFFFF;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13.5px;
+    }
+
+    .pb-banner strong {
+      color: #FFB293;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .pillar-card {
+      background: var(--surface-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+    }
+
+    .pillar-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--border-strong);
+    }
+
+    .pillar-card h3 {
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 0 0 8px 0;
+      letter-spacing: -0.01em;
+    }
+
+    .pillar-card p {
+      font-size: 14.5px;
+      color: var(--ink-secondary);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Section 5: Closing & Contact */
+    .closing-section {
+      background: #FFFFFF;
+    }
+
+    .closing-card {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .closing-logo {
+      height: 36px;
+      width: auto;
+      display: block;
+      margin-bottom: 24px;
+    }
+
+    .closing-title {
+      font-size: clamp(34px, 5vw, 52px);
+      font-weight: 800;
+      letter-spacing: -0.03em;
+      line-height: 1.08;
+      margin: 0 0 14px 0;
+      color: var(--ink);
+    }
+
+    .closing-lead {
+      font-size: clamp(16px, 2vw, 20px);
+      color: var(--ink-secondary);
+      margin: 0 0 28px 0;
+      line-height: 1.5;
+    }
+
+    .contact-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .contact-eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.09em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 12px 0;
+    }
+
+    .contact-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--ink);
+      margin: 0 0 4px 0;
+    }
+
+    .contact-role {
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      margin: 0 0 20px 0;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .email-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      background: var(--ink);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background-color 150ms ease;
+      word-break: break-all;
+    }
+
+    .email-link:hover { background: #292524; }
+
+    .copy-btn {
+      appearance: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface-card);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+    }
+
+    .copy-btn:hover { background: var(--surface-warm); }
+
+    .copy-btn.copied {
+      background: var(--success-soft);
+      border-color: var(--success);
+      color: var(--success);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+      padding: 24px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .footer-inner a {
+      color: var(--ink-secondary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .footer-inner a:hover { color: var(--accent); }
+
+    /* Deck Mode */
+    body.deck-mode {
+      overflow: hidden;
+      height: 100dvh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    body.deck-mode .progress-track,
+    body.deck-mode .nav-links,
+    body.deck-mode .mobile-nav-strip,
+    body.deck-mode .site-footer {
+      display: none !important;
+    }
+
+    body.deck-mode main {
+      flex: 1;
+      overflow-y: auto;
+      display: block;
+      padding: 16px 0 88px;
+    }
+
+    body.deck-mode section.plan-section {
+      display: none;
+      width: 100%;
+      border-top: none !important;
+      padding: 24px 0;
+      background: transparent;
+      animation: deckFadeIn 220ms ease-out;
+    }
+
+    body.deck-mode section.plan-section.deck-active {
+      display: block;
+    }
+
+    @keyframes deckFadeIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .deck-controls {
+      display: none;
+      position: fixed;
+      bottom: 16px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 60;
+      background: rgba(20, 18, 16, 0.94);
+      color: #FFFFFF;
+      padding: 8px 12px;
+      border-radius: 999px;
+      box-shadow: var(--shadow-lg);
+      align-items: center;
+      gap: 12px;
+      backdrop-filter: blur(8px);
+    }
+
+    body.deck-mode .deck-controls { display: inline-flex; }
+
+    .deck-nav-btn {
+      appearance: none;
+      border: none;
+      background: rgba(255, 255, 255, 0.12);
+      color: #FFFFFF;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      font-size: 16px;
+      transition: background-color 150ms ease, opacity 150ms ease;
+    }
+
+    .deck-nav-btn:hover:not(:disabled) { background: var(--accent); }
+    .deck-nav-btn:disabled { opacity: 0.35; cursor: not-allowed; }
+
+    .deck-dots {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .deck-dot {
+      appearance: none;
+      border: none;
+      width: 8px;
+      height: 8px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.32);
+      cursor: pointer;
+      padding: 0;
+      transition: width 180ms ease, background-color 180ms ease;
+    }
+
+    .deck-dot.active {
+      width: 22px;
+      background: var(--accent);
+    }
+
+    .deck-counter {
+      font-size: 12.5px;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: rgba(255, 255, 255, 0.85);
+      min-width: 36px;
+      text-align: center;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 480ms cubic-bezier(0.22, 1, 0.36, 1), transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .reveal.visible,
+    body.deck-mode .reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+      .ps-pair:not(.revealed) .ps-arrow-btn { animation: none; }
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .roadmap-grid,
+      .roadmap-grid.single-phase .phase-bullets,
+      .kpi-grid,
+      .pillars-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .kpi-grid { gap: 16px; }
+
+      .kpi-block {
+        padding: 18px 20px;
+        background: var(--surface-warm);
+        border-radius: var(--radius-md);
+      }
+
+      .cycle-milestone-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .snapshot-strip {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .playbook-flow {
+        grid-template-columns: 1fr;
+      }
+
+      .pb-connector {
+        transform: rotate(90deg);
+        padding: 2px 0;
+      }
+
+      .closing-card {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+    }
+
+    @media (max-width: 820px) {
+      .nav-links { display: none; }
+      .mobile-nav-strip { display: flex; }
+      .ps-header-row { display: none; }
+
+      .ps-pair {
+        grid-template-columns: 1fr;
+        gap: 10px;
+        background: var(--surface-card);
+        border: 1px solid var(--border);
+        border-radius: var(--radius-lg);
+        padding: 14px;
+        box-shadow: var(--shadow-sm);
+      }
+
+      .ps-card {
+        padding: 16px;
+        border-radius: var(--radius-sm);
+      }
+
+      .ps-solution-slot {
+        min-height: 0;
+      }
+
+      .ps-solution-placeholder {
+        position: static;
+        padding: 14px;
+      }
+
+      .ps-pair.revealed .ps-solution-placeholder {
+        display: none;
+      }
+
+      .ps-card.solution {
+        display: none;
+        transform: translateY(-10px);
+        box-shadow: none;
+        border: 1px solid rgba(235, 94, 40, 0.22);
+        background: #FFFBF8;
+      }
+
+      .ps-pair.revealed .ps-card.solution {
+        display: flex;
+        transform: translateY(0);
+        animation: mobileSlideDown 320ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+      }
+
+      @keyframes mobileSlideDown {
+        from { opacity: 0; transform: translateY(-10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+
+      .ps-arrow-btn {
+        width: 42px;
+        height: 42px;
+      }
+
+      .ps-arrow-btn svg {
+        transform: rotate(90deg);
+      }
+
+      .ps-pair:not(.revealed) .ps-arrow-btn {
+        animation: arrowInviteMobile 2.2s ease-in-out infinite;
+      }
+
+      @keyframes arrowInviteMobile {
+        0%, 100% { transform: translateY(0); }
+        45% { transform: translateY(4px); }
+        70% { transform: translateY(0); }
+      }
+
+      .mobile-card-tag { display: block; }
+
+      .timeline-track-wrap {
+        margin: 22px 0 18px;
+        padding: 0 8px;
+      }
+
+      .timeline-node-btn {
+        font-size: 11px;
+      }
+
+      .phase-card.hidden-mobile {
+        display: none;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .container { padding: 0 16px; }
+      .header-inner { padding: 0 14px; height: 56px; }
+      .brand-logo { height: 23px; }
+      .icon-btn span.btn-text { display: none; }
+      .icon-btn { padding: 7px 9px; }
+
+      .viz-card { padding: 18px 16px; }
+
+      .glance-strip {
+        grid-template-columns: 1fr;
+        gap: 10px;
+      }
+
+      .glance-item {
+        flex-direction: row;
+        align-items: baseline;
+        justify-content: space-between;
+        padding: 14px 16px;
+      }
+
+      .phase-pills {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .phase-pill {
+        flex: 1;
+        text-align: center;
+        padding: 7px 6px;
+        font-size: 12px;
+      }
+
+      .cycle-milestone-bar {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-cta-group { width: 100%; }
+      .hero-cta-group a { flex: 1; }
+    }
+
+    /* Clean Print / PDF Output */
+    @media print {
+      .site-header,
+      .progress-track,
+      .deck-controls,
+      .hero-cta-group,
+      .roadmap-controls,
+      .reveal-all-btn,
+      .copy-btn,
+      .site-footer,
+      .ps-solution-placeholder {
+        display: none !important;
+      }
+
+      body { background: #FFFFFF; color: #141210; }
+
+      section.plan-section {
+        padding: 24px 0;
+        break-inside: avoid;
+      }
+
+      .ps-card.solution {
+        opacity: 1 !important;
+        transform: none !important;
+        display: flex !important;
+      }
+
+      .milestone-outcome {
+        max-height: none !important;
+        opacity: 1 !important;
+      }
+
+      .reveal { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#overview" class="brand-link" aria-label="Play48 Strategic Plan Home">
+        <img
+          class="brand-logo"
+          alt="Play48"
+          src="data:image/png;base64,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"
+        />
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="desktopNav">
+          <li><a href="#overview" class="active">Overview</a></li>
+          <li><a href="#pain-points">Pain Points</a></li>
+          <li><a href="#roadmap">90-Day Plan</a></li>
+          <li><a href="#targets">Targets</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <div class="mode-switch" role="group" aria-label="View mode">
+          <button type="button" class="mode-btn" id="btnScrollMode" aria-pressed="true">Scroll</button>
+          <button type="button" class="mode-btn" id="btnDeckMode" aria-pressed="false">Deck</button>
+        </div>
+        <button type="button" class="icon-btn" id="btnPrint" title="Print or save as PDF">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span class="btn-text">PDF</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-nav-strip" id="mobileNav" aria-label="Section navigation">
+      <a href="#overview" class="active">Overview</a>
+      <a href="#pain-points">Pain Points</a>
+      <a href="#roadmap">90-Day Plan</a>
+      <a href="#targets">Targets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="planMain">
+    <!-- SECTION 1: HERO / OVERVIEW -->
+    <section class="plan-section hero-section deck-active" id="overview" data-slide="0">
+      <div class="container">
+        <img
+          class="hero-logo"
+          alt="Play48"
+          src="data:image/png;base64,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"
+        />
+        <p class="eyebrow">Product Manager &amp; Game Producer</p>
+        <h1 class="hero-title">First 90 Days Strategic Plan</h1>
+        <p class="hero-lead">Fast slot game delivery. Scalable studio operations.</p>
+        <div class="accent-rule" aria-hidden="true"></div>
+
+        <div class="hero-meta-row">
+          <div class="author-block">
+            <span class="author-name">Alon Askarov</span>
+            <span class="author-role">Prepared for Play48 Leadership</span>
+          </div>
+
+          <div class="hero-cta-group">
+            <a href="#pain-points" class="btn-primary">
+              Explore the Plan
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn-secondary">Contact Alon</a>
+          </div>
+        </div>
+
+        <div class="glance-strip" aria-label="90-day headline targets">
+          <a href="#targets" class="glance-item">
+            <span class="glance-value accent">&lt; 5 Days</span>
+            <span class="glance-label">Concept to Playable</span>
+          </a>
+          <a href="#targets" class="glance-item">
+            <span class="glance-value">~8 Games</span>
+            <span class="glance-label">1 Game / Week Pace</span>
+          </a>
+          <a href="#targets" class="glance-item">
+            <span class="glance-value">1 Playbook</span>
+            <span class="glance-label">Lead &amp; Lag KPIs</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: PAIN POINTS & SOLUTIONS (CLICK ARROW TO SLIDE & REVEAL) -->
+    <section class="plan-section" id="pain-points" data-slide="1">
+      <div class="container">
+        <div class="section-head-row reveal">
+          <div>
+            <p class="eyebrow">Operational Alignment</p>
+            <h2 class="section-title">Pain Points &amp; Solutions</h2>
+            <p class="section-subtitle">Click each arrow to reveal how structured product operations eliminate delivery friction.</p>
+          </div>
+          <button type="button" class="reveal-all-btn" id="btnToggleAllSolutions" aria-pressed="false">
+            <span id="toggleAllLabel">Reveal all solutions</span>
+          </button>
+        </div>
+
+        <div class="ps-header-row" aria-hidden="true">
+          <div class="ps-col-label">Current Friction</div>
+          <div></div>
+          <div class="ps-col-label solution">Clear Solution</div>
+        </div>
+
+        <div class="ps-list">
+          <article class="ps-pair reveal" data-pair="0">
+            <div class="ps-card problem" role="button" tabindex="0" aria-label="Friction 01: Waste from Late Changes. Click to reveal solution.">
+              <div class="ps-badge num" aria-hidden="true">01</div>
+              <div>
+                <span class="mobile-card-tag problem">Friction 01</span>
+                <h3>Waste from Late Changes</h3>
+                <p>Late scope shifts waste AI, tech art, &amp; IDE effort.</p>
+              </div>
+            </div>
+            <div class="ps-arrow-wrap">
+              <button type="button" class="ps-arrow-btn" aria-expanded="false" aria-label="Reveal solution for Waste from Late Changes" title="Click to reveal solution">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+            <div class="ps-solution-slot">
+              <div class="ps-solution-placeholder" role="button" tabindex="0">
+                <span>Click arrow to reveal solution</span>
+              </div>
+              <div class="ps-card solution">
+                <div class="ps-badge check" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="mobile-card-tag solution">Clear Solution</span>
+                  <h3>Clear Process &amp; Comms</h3>
+                  <p>Structured PLC intake &amp; clear operator channels lock specs early.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="ps-pair reveal" data-pair="1">
+            <div class="ps-card problem" role="button" tabindex="0" aria-label="Friction 02: Longer-Than-Expected Cycle Time. Click to reveal solution.">
+              <div class="ps-badge num" aria-hidden="true">02</div>
+              <div>
+                <span class="mobile-card-tag problem">Friction 02</span>
+                <h3>Longer-Than-Expected Cycle Time</h3>
+                <p>Unclear milestones &amp; slow sign-offs drag delivery.</p>
+              </div>
+            </div>
+            <div class="ps-arrow-wrap">
+              <button type="button" class="ps-arrow-btn" aria-expanded="false" aria-label="Reveal solution for Longer-Than-Expected Cycle Time" title="Click to reveal solution">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+            <div class="ps-solution-slot">
+              <div class="ps-solution-placeholder" role="button" tabindex="0">
+                <span>Click arrow to reveal solution</span>
+              </div>
+              <div class="ps-card solution">
+                <div class="ps-badge check" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="mobile-card-tag solution">Clear Solution</span>
+                  <h3>Planning &amp; Approval Gates</h3>
+                  <p>Invest upfront planning &amp; enforce on-time gate approvals to cut cycle time.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="ps-pair reveal" data-pair="2">
+            <div class="ps-card problem" role="button" tabindex="0" aria-label="Friction 03: Ad-Hoc Studio & Tool Friction. Click to reveal solution.">
+              <div class="ps-badge num" aria-hidden="true">03</div>
+              <div>
+                <span class="mobile-card-tag problem">Friction 03</span>
+                <h3>Ad-Hoc Studio &amp; Tool Friction</h3>
+                <p>Siloed workflows &amp; repeat custom asks slow scale.</p>
+              </div>
+            </div>
+            <div class="ps-arrow-wrap">
+              <button type="button" class="ps-arrow-btn" aria-expanded="false" aria-label="Reveal solution for Ad-Hoc Studio & Tool Friction" title="Click to reveal solution">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </button>
+            </div>
+            <div class="ps-solution-slot">
+              <div class="ps-solution-placeholder" role="button" tabindex="0">
+                <span>Click arrow to reveal solution</span>
+              </div>
+              <div class="ps-card solution">
+                <div class="ps-badge check" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="20 6 9 17 4 12"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <span class="mobile-card-tag solution">Clear Solution</span>
+                  <h3>Backlog &amp; Playbook</h3>
+                  <p>Log process/IDE gaps, run weekly AI retros, &amp; build reusable templates.</p>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: 90-DAY EXECUTION ROADMAP (POP-UP & HIGHLIGHT MILESTONES) -->
+    <section class="plan-section" id="roadmap" data-slide="2">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow">Execution Roadmap</p>
+          <h2 class="section-title">90-Day Plan: Ship, Standardize, Scale</h2>
+          <p class="section-subtitle">Select a phase to pop up its milestones and inspect the concrete studio deliverables for each 30-day sprint.</p>
+        </div>
+
+        <div class="roadmap-controls reveal">
+          <div class="phase-pills" role="group" aria-label="Select roadmap phase">
+            <button type="button" class="phase-pill" data-phase="all" aria-pressed="false">All Phases</button>
+            <button type="button" class="phase-pill" data-phase="1" aria-pressed="true">Days 1–30</button>
+            <button type="button" class="phase-pill" data-phase="2" aria-pressed="false">Days 31–60</button>
+            <button type="button" class="phase-pill" data-phase="3" aria-pressed="false">Days 61–90</button>
+          </div>
+          <p class="roadmap-hint" id="roadmapHint">Viewing Phase 1 milestones — click any phase card or timeline node to switch</p>
+        </div>
+
+        <div class="timeline-track-wrap reveal">
+          <div class="timeline-rail">
+            <div class="timeline-progress" id="timelineProgress" style="width: 0%;"></div>
+          </div>
+          <div class="timeline-nodes">
+            <button type="button" class="timeline-node-btn reached active" data-phase="1">
+              <span class="timeline-node-dot"></span>
+              <span>Days 1–30 · Ship</span>
+            </button>
+            <button type="button" class="timeline-node-btn" data-phase="2">
+              <span class="timeline-node-dot"></span>
+              <span>Days 31–60 · Standardize</span>
+            </button>
+            <button type="button" class="timeline-node-btn" data-phase="3">
+              <span class="timeline-node-dot"></span>
+              <span>Days 61–90 · Scale</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Focused Milestone Spotlight directly under the timeline (zero scroll needed) -->
+        <div class="milestone-spotlight" id="milestoneSpotlight" role="region" aria-live="polite" aria-label="Selected milestone details">
+          <div class="spotlight-body">
+            <div class="spotlight-meta" id="spotlightMeta">Days 1–30 · Milestone 1 of 3</div>
+            <h4 class="spotlight-title" id="spotlightTitle">Architecture Deep Dive</h4>
+            <p class="spotlight-desc" id="spotlightDesc">Map studio &amp; slot creation flow.</p>
+            <span class="spotlight-deliverable" id="spotlightDeliverable">Deliverable: End-to-end production &amp; IDE flow map</span>
+          </div>
+          <div class="spotlight-actions">
+            <button type="button" class="spotlight-btn" id="spotlightPrev" aria-label="Previous milestone" title="Previous milestone">←</button>
+            <button type="button" class="spotlight-btn" id="spotlightNext" aria-label="Next milestone" title="Next milestone">→</button>
+            <button type="button" class="spotlight-btn" id="spotlightClose" aria-label="Close milestone spotlight" title="Close">×</button>
+          </div>
+        </div>
+
+        <div class="roadmap-grid single-phase" id="roadmapGrid">
+          <article class="phase-card highlighted reveal" data-phase-card="1">
+            <div class="phase-header">
+              <p class="phase-window">Days 1–30</p>
+              <span class="phase-badge">Phase 1 · Ship</span>
+            </div>
+            <h3>Learn &amp; Ship Fast</h3>
+            <ul class="phase-bullets">
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="0">
+                <strong>Architecture Deep Dive:</strong> Map studio &amp; slot creation flow.
+                <span class="milestone-outcome">Deliverable: End-to-end production &amp; IDE flow map</span>
+              </li>
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="1">
+                <strong>Rapid Delivery:</strong> Ship lead slot + 3 projects while logging process.
+                <span class="milestone-outcome">Deliverable: 4 builds shipped with live process telemetry</span>
+              </li>
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="2">
+                <strong>Gap &amp; Bottleneck Backlog:</strong> Log tool &amp; workflow friction.
+                <span class="milestone-outcome">Deliverable: Prioritized IDE &amp; workflow friction log</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="phase-card dimmed hidden-mobile reveal" data-phase-card="2">
+            <div class="phase-header">
+              <p class="phase-window">Days 31–60</p>
+              <span class="phase-badge">Phase 2 · Standardize</span>
+            </div>
+            <h3>Process &amp; IDE Evolution</h3>
+            <ul class="phase-bullets">
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="3">
+                <strong>Process &amp; Backlog Execution:</strong> Embed RAD/PLC &amp; prioritize tool/process fixes.
+                <span class="milestone-outcome">Deliverable: Enforced PLC gates &amp; top IDE fixes shipped</span>
+              </li>
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="4">
+                <strong>AI Retros:</strong> Weekly prompt, art, &amp; math quality tuning.
+                <span class="milestone-outcome">Deliverable: Weekly AI quality calibration loop</span>
+              </li>
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="5">
+                <strong>IDE &amp; Workflow Upgrades:</strong> Turn recurring asks into reusable templates.
+                <span class="milestone-outcome">Deliverable: Reusable slot templates cutting custom rework</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="phase-card dimmed hidden-mobile reveal" data-phase-card="3">
+            <div class="phase-header">
+              <p class="phase-window">Days 61–90</p>
+              <span class="phase-badge">Phase 3 · Scale</span>
+            </div>
+            <h3>Prepare for Scale</h3>
+            <ul class="phase-bullets">
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="6">
+                <strong>Playbook Codification:</strong> Package captured workflows into team playbook.
+                <span class="milestone-outcome">Deliverable: Complete Play48 Studio Production Playbook</span>
+              </li>
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="7">
+                <strong>Client &amp; Dev Alignment:</strong> Clear operator channels &amp; zero product-dev barriers.
+                <span class="milestone-outcome">Deliverable: Streamlined operator intake &amp; sign-off SLA</span>
+              </li>
+              <li class="milestone-item" tabindex="0" role="button" data-ms-idx="8">
+                <strong>Lead/Lag Governance:</strong> Track prep time &amp; gate speed vs. cycle time.
+                <span class="milestone-outcome">Deliverable: Live KPI cadence sustaining &lt; 5-day velocity</span>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: MEASURABLE IMPACT & INTERACTIVE VISUALIZATIONS -->
+    <section class="plan-section" id="targets" data-slide="3">
+      <div class="container">
+        <div class="reveal">
+          <p class="eyebrow">Measurable Impact</p>
+          <h2 class="section-title">90-Day Targets &amp; Studio Scale</h2>
+          <p class="section-subtitle">Concrete velocity benchmarks backed by parallel PLC execution and continuous playbook documentation.</p>
+        </div>
+
+        <div class="kpi-grid reveal">
+          <div class="kpi-block">
+            <p class="kpi-number accent">&lt; 5 Days</p>
+            <h3 class="kpi-title">Concept to Playable</h3>
+            <p class="kpi-desc">Faster turnaround via clear process.</p>
+          </div>
+          <div class="kpi-block">
+            <p class="kpi-number">~8 Games</p>
+            <h3 class="kpi-title">1 Game / Week Pace</h3>
+            <p class="kpi-desc">4 parallel tracks after fast IDE ramp-up.</p>
+          </div>
+          <div class="kpi-block">
+            <p class="kpi-number">1 Playbook</p>
+            <h3 class="kpi-title">Lead &amp; Lag KPIs</h3>
+            <p class="kpi-desc">Cut prep time &amp; gate delays to speed cycle time.</p>
+          </div>
+        </div>
+
+        <div class="charts-stack">
+          <!-- GRAPH 1: END-TO-END CYCLE TIME REDUCTION -->
+          <div class="viz-card reveal">
+            <div class="viz-header">
+              <div>
+                <p class="viz-eyebrow">Velocity Curve · Concept to Playable</p>
+                <h3 class="viz-title">End-to-End Game Production Time (Days 1 → 90)</h3>
+                <p class="viz-desc">Compressing turnaround from ~2 weeks today to under 5 days by locking specs early and eliminating gate friction.</p>
+              </div>
+              <div class="cycle-readout" id="cycleReadout">
+                <span>Day 90 Target:</span>
+                <strong>4.5 Days (&minus;68%)</strong>
+              </div>
+            </div>
+
+            <div class="chart-svg-wrap">
+              <svg class="cycle-svg" viewBox="0 0 760 250" role="img" aria-label="Line chart showing game production cycle time decreasing from 14 days today to 4.5 days by Day 90">
+                <defs>
+                  <linearGradient id="cycleAreaGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#EB5E28" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#EB5E28" stop-opacity="0.01" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Horizontal grid lines (0, 5, 10, 15 days) -->
+                <g stroke="#E6E2DA" stroke-width="1">
+                  <line x1="64" y1="200" x2="720" y2="200" />
+                  <line x1="64" y1="145" x2="720" y2="145" />
+                  <line x1="64" y1="90" x2="720" y2="90" />
+                  <line x1="64" y1="35" x2="720" y2="35" />
+                </g>
+
+                <!-- Y-axis labels -->
+                <g fill="#57534E" font-size="12" font-weight="600" text-anchor="end">
+                  <text x="52" y="204">0d</text>
+                  <text x="52" y="149">5d</text>
+                  <text x="52" y="94">10d</text>
+                  <text x="52" y="39">15d</text>
+                </g>
+
+                <!-- Target < 5 Days dashed line -->
+                <line x1="64" y1="145" x2="720" y2="145" stroke="#EB5E28" stroke-width="1.5" stroke-dasharray="6 5" />
+                <rect x="602" y="124" width="118" height="20" rx="10" fill="#FFF0EA" />
+                <text x="661" y="138" fill="#EB5E28" font-size="11.5" font-weight="700" text-anchor="middle">&lt; 5 Days Target</text>
+
+                <!-- Area fill under curve: (90, 46 [14d]) -> (290, 90 [10d]) -> (490, 123 [7d]) -> (690, 150.5 [4.5d]) -->
+                <path d="M 90 46 C 175 46, 205 90, 290 90 C 375 90, 405 123, 490 123 C 575 123, 605 150.5, 690 150.5 L 690 200 L 90 200 Z" fill="url(#cycleAreaGrad)" />
+
+                <!-- Main curve -->
+                <path d="M 90 46 C 175 46, 205 90, 290 90 C 375 90, 405 123, 490 123 C 575 123, 605 150.5, 690 150.5" fill="none" stroke="#EB5E28" stroke-width="3.5" stroke-linecap="round" />
+
+                <!-- X-axis labels -->
+                <g fill="#57534E" font-size="12" font-weight="700" text-anchor="middle">
+                  <text x="90" y="226">Today (Baseline)</text>
+                  <text x="290" y="226">Day 30</text>
+                  <text x="490" y="226">Day 60</text>
+                  <text x="690" y="226">Day 90</text>
+                </g>
+
+                <!-- Interactive Data Points -->
+                <g class="cycle-point" data-cycle-idx="0" tabindex="0" role="button" aria-label="Today baseline: 14 days">
+                  <circle class="outer" cx="90" cy="46" r="16" fill="#EB5E28" fill-opacity="0.08" />
+                  <circle cx="90" cy="46" r="6.5" fill="#FFFFFF" stroke="#141210" stroke-width="3" />
+                  <text x="90" y="27" fill="#141210" font-size="13" font-weight="800" text-anchor="middle">~14 days</text>
+                </g>
+
+                <g class="cycle-point" data-cycle-idx="1" tabindex="0" role="button" aria-label="Day 30: 10 days">
+                  <circle class="outer" cx="290" cy="90" r="16" fill="#EB5E28" fill-opacity="0.08" />
+                  <circle cx="290" cy="90" r="6.5" fill="#FFFFFF" stroke="#EB5E28" stroke-width="3" />
+                  <text x="290" y="71" fill="#141210" font-size="13" font-weight="800" text-anchor="middle">~10 days</text>
+                </g>
+
+                <g class="cycle-point" data-cycle-idx="2" tabindex="0" role="button" aria-label="Day 60: 7 days">
+                  <circle class="outer" cx="490" cy="123" r="16" fill="#EB5E28" fill-opacity="0.08" />
+                  <circle cx="490" cy="123" r="6.5" fill="#FFFFFF" stroke="#EB5E28" stroke-width="3" />
+                  <text x="490" y="104" fill="#141210" font-size="13" font-weight="800" text-anchor="middle">~7 days</text>
+                </g>
+
+                <g class="cycle-point active" data-cycle-idx="3" tabindex="0" role="button" aria-label="Day 90: under 5 days">
+                  <circle class="outer" cx="690" cy="150.5" r="18" fill="#EB5E28" fill-opacity="0.22" />
+                  <circle cx="690" cy="150.5" r="7" fill="#EB5E28" stroke="#FFFFFF" stroke-width="2.5" />
+                  <text x="690" y="176" fill="#EB5E28" font-size="13" font-weight="800" text-anchor="middle">&lt; 5 days</text>
+                </g>
+              </svg>
+            </div>
+
+            <div class="cycle-milestone-bar">
+              <button type="button" class="cycle-step-btn" data-cycle-idx="0">
+                <div class="cycle-step-top">
+                  <span class="cycle-step-label">Today</span>
+                  <span class="cycle-step-days">~14 days</span>
+                </div>
+                <p class="cycle-step-note">Late scope shifts, unclear gates, and ad-hoc custom asks.</p>
+              </button>
+              <button type="button" class="cycle-step-btn" data-cycle-idx="1">
+                <div class="cycle-step-top">
+                  <span class="cycle-step-label">Day 30</span>
+                  <span class="cycle-step-days">~10 days</span>
+                </div>
+                <p class="cycle-step-note">Flow mapped, bottleneck backlog logged, first 4 projects shipped.</p>
+              </button>
+              <button type="button" class="cycle-step-btn" data-cycle-idx="2">
+                <div class="cycle-step-top">
+                  <span class="cycle-step-label">Day 60</span>
+                  <span class="cycle-step-days">~7 days</span>
+                </div>
+                <p class="cycle-step-note">RAD/PLC gates embedded, weekly AI retros &amp; reusable templates.</p>
+              </button>
+              <button type="button" class="cycle-step-btn active" data-cycle-idx="3">
+                <div class="cycle-step-top">
+                  <span class="cycle-step-label">Day 90</span>
+                  <span class="cycle-step-days">&lt; 5 days</span>
+                </div>
+                <p class="cycle-step-note">Playbook codified, locked operator intake, Lead/Lag governance.</p>
+              </button>
+            </div>
+          </div>
+
+          <!-- GRAPH 2: PARALLEL PLC GANTT CHART (4 TRACKS AT ONCE) -->
+          <div class="viz-card reveal">
+            <div class="viz-header">
+              <div>
+                <p class="viz-eyebrow">Parallel Portfolio · 4 Concurrent Tracks</p>
+                <h3 class="viz-title">Staggered PLC Gantt: 4 Active Games at Any Single Moment</h3>
+                <p class="viz-desc">Each parallel track runs in a different Product Lifecycle (PLC) stage — enabling a steady 1 game/week cadence without team contention.</p>
+              </div>
+              <div class="plc-legend" aria-label="PLC stage legend">
+                <span class="plc-tag"><span class="plc-dot" style="background: var(--plc-discovery);"></span>Discovery</span>
+                <span class="plc-tag"><span class="plc-dot" style="background: var(--plc-planning);"></span>Planning</span>
+                <span class="plc-tag"><span class="plc-dot" style="background: var(--plc-execution);"></span>Execution</span>
+                <span class="plc-tag"><span class="plc-dot" style="background: var(--plc-evaluation);"></span>Evaluation</span>
+              </div>
+            </div>
+
+            <div class="gantt-controls">
+              <div class="week-selector" id="weekSelector" role="group" aria-label="Inspect week snapshot">
+                <span class="week-selector-label">Inspect snapshot:</span>
+              </div>
+              <span style="font-size: 12.5px; font-weight: 600; color: var(--ink-muted);">Click any week column to inspect all 4 tracks</span>
+            </div>
+
+            <!-- Live 4-Track Snapshot Strip -->
+            <div class="snapshot-strip" id="snapshotStrip" aria-live="polite"></div>
+
+            <!-- Gantt Chart Grid -->
+            <div class="gantt-scroll">
+              <div class="gantt-grid" id="ganttGrid" role="table" aria-label="90-day 4-track parallel PLC Gantt chart"></div>
+            </div>
+          </div>
+
+          <!-- GRAPH 3: ONGOING DOCUMENTATION -> PLAYBOOK BUILDER -->
+          <div class="viz-card reveal">
+            <div class="viz-header">
+              <div>
+                <p class="viz-eyebrow">Ongoing Documentation Project</p>
+                <h3 class="viz-title">How the Studio Playbook Is Built Across 90 Days</h3>
+                <p class="viz-desc">Rather than writing documentation at the end, every shipped game and weekly retro continuously feeds the Playbook.</p>
+              </div>
+              <div class="playbook-meter-wrap" aria-label="Playbook completion progress">
+                <div class="playbook-meter-bar">
+                  <div class="playbook-meter-fill" id="pbMeterFill" style="width: 100%;"></div>
+                </div>
+                <span class="playbook-meter-pct" id="pbMeterPct">100%</span>
+              </div>
+            </div>
+
+            <div class="playbook-flow" id="playbookFlow">
+              <article class="pb-stage" data-pb-stage="1" tabindex="0" role="button">
+                <div class="pb-stage-top">
+                  <span class="pb-days">Days 1–30</span>
+                  <span class="pb-step-tag">35% Built</span>
+                </div>
+                <h4>1. Capture Live Friction</h4>
+                <div class="pb-bricks">
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>Architecture &amp; slot flow maps</div>
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>Real-time logs from first 4 builds</div>
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>IDE &amp; workflow bottleneck register</div>
+                </div>
+                <div class="pb-stage-output">Output: Living Process Log &amp; Gap Backlog</div>
+              </article>
+
+              <div class="pb-connector" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+
+              <article class="pb-stage" data-pb-stage="2" tabindex="0" role="button">
+                <div class="pb-stage-top">
+                  <span class="pb-days">Days 31–60</span>
+                  <span class="pb-step-tag">70% Built</span>
+                </div>
+                <h4>2. Standardize &amp; Template</h4>
+                <div class="pb-bricks">
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>RAD / PLC intake &amp; gate checklists</div>
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>Weekly AI prompt, art &amp; math guides</div>
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>Reusable IDE &amp; feature templates</div>
+                </div>
+                <div class="pb-stage-output">Output: Repeatable Templates &amp; Gate SOPs</div>
+              </article>
+
+              <div class="pb-connector" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+
+              <article class="pb-stage active" data-pb-stage="3" tabindex="0" role="button">
+                <div class="pb-stage-top">
+                  <span class="pb-days">Days 61–90</span>
+                  <span class="pb-step-tag">100% Codified</span>
+                </div>
+                <h4>3. Codify for Studio Scale</h4>
+                <div class="pb-bricks">
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>Unified Play48 Production Playbook</div>
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>Operator comms &amp; compliance handbook</div>
+                  <div class="pb-brick"><span class="pb-brick-dot"></span>Lead/Lag KPI governance framework</div>
+                </div>
+                <div class="pb-stage-output">Output: 1 Turnkey Team Onboarding Playbook</div>
+              </article>
+            </div>
+
+            <div class="pb-banner" id="pbBanner">
+              <span><strong>Day 90 Milestone:</strong> Every build, retro, and gate approval is synthesized into <strong>1 living Playbook</strong> so new producers and devs ramp in days, not weeks.</span>
+              <span style="font-size: 12px; opacity: 0.78;">Click any stage above to inspect</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar-card">
+            <h3>Tool &amp; Process Backlog</h3>
+            <p>Prioritize IDE &amp; workflow fixes from real build friction.</p>
+          </article>
+          <article class="pillar-card">
+            <h3>Playbook &amp; Compliance</h3>
+            <p>Capture process knowledge &amp; early client changes.</p>
+          </article>
+          <article class="pillar-card">
+            <h3>AI &amp; Dev Calibration</h3>
+            <p>Weekly prompt/art syncs &amp; zero product-dev friction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: THANK YOU & CONTACT -->
+    <section class="plan-section closing-section" id="contact" data-slide="4">
+      <div class="container">
+        <div class="closing-card reveal">
+          <div>
+            <img
+              class="closing-logo"
+              alt="Play48"
+              src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMgAAAA8CAMAAAAUhQWjAAAAwFBMVEWgoKDn39Ll3dP6zqnj39iUlJT64qrp4NVkZGRgYGD6oGOcnJz3tomYmJhlZWVjY2P2tK/40bHxqm4tLS36eHgxMTH9hDn//3//CQDwtI/8bx7tupT//wC0tGr/fx/21LQ6Ojo1NTV///+qVVX/AP/yfUD/qv8AAAD9WwETExMICAj+/v4nJyf9/vw1NTW9vb1+fn75YwxJSUn9/fh2dnb7+/WqqqpnZ2f5dytbW1tVVVX8/PX0TQD5p3D4ikk9PT25iX1lAAAAQHRSTlPcEM3rnpMHY8cV+VfyEWuoBqAEDAKA/wIBmv9tAQMDaX/SAgMC/wMA/v77B/4s/QUD/vlN+3ME+f61+oX4/PwEGcqAngAACQ9JREFUeNrdWml34rgSlRdsMBAInZdeZ+YtM09Y5d1sYcv//1dTWmxLtmHS3fkAXef0aRCOpeuqunVLMqG/iJFfGgiAZwHcPxAOYf0nte7fI+XB99clpR8bbOrjHO4HiAe+czqfTycbKDQ+AmEI5V6AALWD5XGJdnYqJEDj0jkF55PjxdS7DyAe9c9LZTs7Finv0dg+iZE8sNd0cw9ArHk5qXDkx5PPnz9YsbM7VqPO+jZZwAQCC/q4W9aWqzSxd8u8HnPAg5sH4lE3WGrGs+T/tNTHjoFPF7cfWjDRcSxPwNnKfdbH0CXf4LaBYMw4uQHk/Il76fMXY9CJ6Y0DmVPfCCzkLR+8p9j00vJ060CevLiFA8OIeot4orspF/F200CAOrsWkOUk/h1Da2cA6QktSLNXzbIsba5Is+ydKs8mezXvK6dqA1lopbBe9MTFbHeN8d0j/K8FJOudFy7/9CMGxn8mQh2ItSidZcfOLlgUk6QpI8egbFdEDDUyNI1YoOYEdzh03wfKePhiy2gYYQyoKYmLA2kDpFUKa7P5st3TsUJyFNBMHFk8jELNWBhGEXHpFGADBH9KBpD9ZFrBKH7AO0WEI7GoT+oZo+2Aj9VAAEth3gUyKREJNGXyjMg+th07iFhoGmOsGFD+DAr8ie39n1dohE/CIkKtVzre4wT1VCFZ05RopbCDI8+Rt2yYU4gn512ef/nLcRF96+GO6CzsMYZ+mEqMLBrhVT/jj2lJ1MpnFHEkzHxqpFQe6ZbC2p7tNddW4NuPE9tF/8C6xVrTHo+I++/HVAFJaiCQ1tZQXvNZI5A03TQ4gFR3fcGl7FvTsXAGpCqFp+UFO6MA9uaaHOs8rszfspbJ+79YBhBoh9cILvJaZvLVQ8gaIIRV4VvPVEzJhVKoxdcZNTD1LLDQ8D/aEb8Ztch+vy8q2xeRuv1YByLaTNcmytyNIDZs2mwkhhatptTno5nEUZLm6b/QqfQ/S7ZohfLJkFwqhXp0TeJmmk/QR/FgmDUt5FxEA4IXlaSIGkuIDzQFaxWFyQxeM4M/xvswLJDsOF8hDqYBkajYyhdTPQhYbM+B/NYthWZZXJ4+Px6E+YfekpS1vwqywskMj9jtCCwI0sEMV4lBbtLHuMCgwYDBW42ojgOBDKU/fHXxUJIwArF+6yuFhh3z59PEcSan4IQd4j+2I7yyCCDbBgjma5ekQwLllsl0bZ6QwCEuIPzLg46DA5EukGU5ndrytoTCU38pbGPh/45cRx7g0k5KpjjJoutt2yPUTbrUxqJBuWIV8ajo2lQ4WGhzHFGV2waQIkbthXpLRRoHguXuuPwOe0M/AvIxNTnyQK29zjU13STTQVIhoUp+VP5gK85XFY7CyBF0ZiyllQzihHS6wn+wfBn0yXh4xSfi264tjCQyXmrWeoCq1kSJNEVs0SxWKSCQbDZZg2OLMqrGQXw5/ELH4noWrQT5JQoz8eJLpfBKYYEeaeprlKSWtq3ryIdYkj/7D7GVDeXAKoYGCb+vhkPzB9buvQICKhhZJeyEciG8FObf5xGrA2RDy0HRqYfc+1WOxDJptnH9N/FKJq1PY0UDiGTsPiQXcFg1kFpI1IKLDS1ypRReypFOaG2ssktJePdNI1FkKOMzn1qq1MAgFD+NsSTWPsGQq/LjYOKgaQXkA7S1HSt8Sr7uvscbSF6TEhbdfoR19S85YIE2gPDgmULFsQ/ypzFeVfmkfsZspftjf4jL2K+AKF+a5AfkDYHVXIDlxPF79rHHUYuSGIuGa6wn7dBaKcYDrPQ1kAwaJGHXH2jb1Wq1DavQmoUdrbW3yFvzAyX9l8CZxz3cO4JtlRV1uhMUaLwut5N96FqpOETSPJJREV0mjo2u1Zslc62lqozgv4gpMUS+g62cEmjPuYKlah0LV0oP2i42h7zyZm365VmQJHsSozbRgAgkrMGxxrGXsNcqrRUWdrzB2ivTi23f7JFlwMXNYu71tP5qkTwlzc2CTCuIhRZ9WIdHJhBogHAcl7q1piBGY3XgIRMmIuc34pisseWlYM0XC2/e7hDrJWVSo2xq9dhIlIEeKsU6M4BkWdVlCByWfDpcOHaBVFpLbA1tqMou4ryxeKxjq5F1Xk+ri1o1zTqquG51DdHI9hUpKSCbun3lOETDCLPEIMEWkAJ7SIC0AeJOjjoz5f2htrPpmkd9fPjj81e3NLT8Rj5sRro8UG0+bH3MfCBFzTLbckqF5mCrEtc9MnBU7f3g3/+qbbZiLa01VnVV0iHK+EOQC2W7zHcB1+rOJHjOu5spHk9zcE7Pu905sGMt51G0882ZvQud1ptvByWiQ0p5tfFXSmLxRiODAf/JxeqYGTh6z5EgHlZA7FBlhVA62yrZ5/SASw8ChGAfZINX2pNWuX/+ShfgUUtiRgcZ1R0/20Msf/1C2B0Stz5R9e3BcDgjllht89NDO67kA/pQ2esH9G6i6ojSKorra/qlTxQOvrs+rPXZ/cnOONwpwZtvuLzMZRzu7HgO7d3MKxudamVGS1ntgQL1i25ctbNto2mtTnVBDUeaueZec2saG128UyJfgXbocAzWT56xiZ1eQoPND+gXZs0Wdyq2oKd0EF6PK5lvjUQhrLuFxnt2sDzPs/Rb8A1fu0Gy+wyLj4jN2Mqmv397ny3dkap9jGhx1eNbme5DpF1/ZdAy4rj8Uo0l151Xq/aeqHngYx/aW6c/alIZMI5jdCVEYSAiSbC1P0s0Wbcd4Bi5/JfNZvDuETpAnPV7ARGSMeIbuNfOvYVEjhIiP1OXJErVbXnPC1decwJ4zCuPfKaLJzO0chu+vRMQQS42trXX97n5qaztS4rntTnljTUfgcsv1Qj7iGx7rE7g4rn3BPpmS/DHO77LAT/3F3zL8ppHNBdgHGH+1y9F5HwE3vMFiCxN37J84yAA+OZTPXIttGI7r3eAuCyHR3RRLtn3cGsvpl15FdCjvjqpOrtCkXyijyfx/Yvj4pe7AYKOfDxjlhx3Tixq5SePHuxTEDiPMb0nIGj/tSfn86kRVk/V+2dwcy8NkOvcgDLMP2gCUfnBg/VdAflxerw5IFyGWX1HO3BnQO7HfhkgfwNVGvi1hZKbtAAAAABJRU5ErkJggg=="
+            />
+            <h2 class="closing-title">Thank You</h2>
+            <p class="closing-lead">Ready to ship fast and scale Play48 together.</p>
+            <div class="accent-rule" aria-hidden="true"></div>
+          </div>
+
+          <div class="contact-box">
+            <p class="contact-eyebrow">Contact</p>
+            <p class="contact-name">Alon Askarov</p>
+            <p class="contact-role">Product Manager &amp; Game Producer</p>
+            <div class="contact-actions">
+              <a class="email-link" href="mailto:alon.askarov@gmail.com">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                alon.askarov@gmail.com
+              </a>
+              <button type="button" class="copy-btn" id="btnCopyEmail">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copyLabel">Copy Email</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Alon Askarov · Play48 First 90 Days Strategic Plan</span>
+      <a href="#overview">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Deck Mode Controls -->
+  <div class="deck-controls" role="region" aria-label="Slide controls">
+    <button type="button" class="deck-nav-btn" id="deckPrev" aria-label="Previous slide">←</button>
+    <div class="deck-dots" id="deckDots" aria-label="Slide selector"></div>
+    <span class="deck-counter" id="deckCounter">1 / 5</span>
+    <button type="button" class="deck-nav-btn" id="deckNext" aria-label="Next slide">→</button>
+  </div>
+
+  <script>
+    (function () {
+      const sections = Array.from(document.querySelectorAll('section.plan-section'));
+      const desktopLinks = Array.from(document.querySelectorAll('#desktopNav a'));
+      const mobileLinks = Array.from(document.querySelectorAll('#mobileNav a'));
+      const progressFill = document.getElementById('progressFill');
+
+      // 1. Reading progress bar & scroll spy
+      function updateScrollUI() {
+        if (document.body.classList.contains('deck-mode')) return;
+        const scrollTop = window.scrollY || document.documentElement.scrollTop;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        progressFill.style.width = pct.toFixed(1) + '%';
+
+        let currentId = sections[0].id;
+        const offset = 140;
+        for (const sec of sections) {
+          const rect = sec.getBoundingClientRect();
+          if (rect.top <= offset) currentId = sec.id;
+        }
+        if (window.innerHeight + scrollTop >= document.documentElement.scrollHeight - 40) {
+          currentId = sections[sections.length - 1].id;
+        }
+        [desktopLinks, mobileLinks].forEach((group) => {
+          group.forEach((a) => {
+            a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+          });
+        });
+      }
+
+      window.addEventListener('scroll', updateScrollUI, { passive: true });
+      window.addEventListener('resize', updateScrollUI, { passive: true });
+      updateScrollUI();
+
+      // 2. Scroll reveal observer
+      const revealEls = Array.from(document.querySelectorAll('.reveal'));
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('visible');
+                io.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08, rootMargin: '0px 0px -24px 0px' }
+        );
+        revealEls.forEach((el) => io.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add('visible'));
+      }
+
+      // 3. Interactive Pain Points -> Slide & Reveal Solutions
+      const psPairs = Array.from(document.querySelectorAll('.ps-pair'));
+      const btnToggleAll = document.getElementById('btnToggleAllSolutions');
+      const toggleAllLabel = document.getElementById('toggleAllLabel');
+
+      function updateToggleAllBtn() {
+        const allRevealed = psPairs.every((p) => p.classList.contains('revealed'));
+        btnToggleAll.setAttribute('aria-pressed', String(allRevealed));
+        toggleAllLabel.textContent = allRevealed ? 'Hide all solutions' : 'Reveal all solutions';
+      }
+
+      function setPairRevealed(pair, revealed) {
+        pair.classList.toggle('revealed', revealed);
+        const arrowBtn = pair.querySelector('.ps-arrow-btn');
+        if (arrowBtn) arrowBtn.setAttribute('aria-expanded', String(revealed));
+        updateToggleAllBtn();
+      }
+
+      psPairs.forEach((pair) => {
+        const arrowBtn = pair.querySelector('.ps-arrow-btn');
+        const problemCard = pair.querySelector('.ps-card.problem');
+        const placeholder = pair.querySelector('.ps-solution-placeholder');
+
+        const toggle = () => setPairRevealed(pair, !pair.classList.contains('revealed'));
+
+        arrowBtn.addEventListener('click', toggle);
+        problemCard.addEventListener('click', toggle);
+        placeholder.addEventListener('click', () => setPairRevealed(pair, true));
+
+        [problemCard, placeholder].forEach((el) => {
+          el.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              toggle();
+            }
+          });
+        });
+      });
+
+      btnToggleAll.addEventListener('click', () => {
+        const allRevealed = psPairs.every((p) => p.classList.contains('revealed'));
+        psPairs.forEach((pair, i) => {
+          setTimeout(() => setPairRevealed(pair, !allRevealed), allRevealed ? 0 : i * 90);
+        });
+      });
+
+      // 4. Interactive 90-Day Roadmap (Pop-up under timeline — zero scroll needed)
+      const phasePills = Array.from(document.querySelectorAll('.phase-pill'));
+      const timelineNodes = Array.from(document.querySelectorAll('.timeline-node-btn'));
+      const phaseCards = Array.from(document.querySelectorAll('[data-phase-card]'));
+      const roadmapGrid = document.getElementById('roadmapGrid');
+      const timelineProgress = document.getElementById('timelineProgress');
+      const roadmapHint = document.getElementById('roadmapHint');
+
+      const milestoneItems = Array.from(document.querySelectorAll('.milestone-item'));
+      const spotlight = document.getElementById('milestoneSpotlight');
+      const spotlightMeta = document.getElementById('spotlightMeta');
+      const spotlightTitle = document.getElementById('spotlightTitle');
+      const spotlightDesc = document.getElementById('spotlightDesc');
+      const spotlightDeliverable = document.getElementById('spotlightDeliverable');
+      const spotlightPrev = document.getElementById('spotlightPrev');
+      const spotlightNext = document.getElementById('spotlightNext');
+      const spotlightClose = document.getElementById('spotlightClose');
+
+      const milestoneData = [
+        { phase: '1', window: 'Days 1–30 · Ship', num: 'Milestone 1 of 3', title: 'Architecture Deep Dive', desc: 'Map studio & slot creation flow.', deliverable: 'Deliverable: End-to-end production & IDE flow map' },
+        { phase: '1', window: 'Days 1–30 · Ship', num: 'Milestone 2 of 3', title: 'Rapid Delivery', desc: 'Ship lead slot + 3 projects while logging process.', deliverable: 'Deliverable: 4 builds shipped with live process telemetry' },
+        { phase: '1', window: 'Days 1–30 · Ship', num: 'Milestone 3 of 3', title: 'Gap & Bottleneck Backlog', desc: 'Log tool & workflow friction.', deliverable: 'Deliverable: Prioritized IDE & workflow friction log' },
+        { phase: '2', window: 'Days 31–60 · Standardize', num: 'Milestone 1 of 3', title: 'Process & Backlog Execution', desc: 'Embed RAD/PLC & prioritize tool/process fixes.', deliverable: 'Deliverable: Enforced PLC gates & top IDE fixes shipped' },
+        { phase: '2', window: 'Days 31–60 · Standardize', num: 'Milestone 2 of 3', title: 'AI Retros', desc: 'Weekly prompt, art, & math quality tuning.', deliverable: 'Deliverable: Weekly AI quality calibration loop' },
+        { phase: '2', window: 'Days 31–60 · Standardize', num: 'Milestone 3 of 3', title: 'IDE & Workflow Upgrades', desc: 'Turn recurring asks into reusable templates.', deliverable: 'Deliverable: Reusable slot templates cutting custom rework' },
+        { phase: '3', window: 'Days 61–90 · Scale', num: 'Milestone 1 of 3', title: 'Playbook Codification', desc: 'Package captured workflows into team playbook.', deliverable: 'Deliverable: Complete Play48 Studio Production Playbook' },
+        { phase: '3', window: 'Days 61–90 · Scale', num: 'Milestone 2 of 3', title: 'Client & Dev Alignment', desc: 'Clear operator channels & zero product-dev barriers.', deliverable: 'Deliverable: Streamlined operator intake & sign-off SLA' },
+        { phase: '3', window: 'Days 61–90 · Scale', num: 'Milestone 3 of 3', title: 'Lead/Lag Governance', desc: 'Track prep time & gate speed vs. cycle time.', deliverable: 'Deliverable: Live KPI cadence sustaining < 5-day velocity' }
+      ];
+
+      let activeMilestoneIdx = -1;
+
+      const hintCopy = {
+        all: 'Showing all 3 phases — click any milestone or timeline node to spotlight it under the timeline',
+        '1': 'Phase 1 (Days 1–30) — click any milestone below to spotlight its deliverable right under the timeline',
+        '2': 'Phase 2 (Days 31–60) — click any milestone below to spotlight its deliverable right under the timeline',
+        '3': 'Phase 3 (Days 61–90) — click any milestone below to spotlight its deliverable right under the timeline'
+      };
+
+      function closeSpotlight() {
+        activeMilestoneIdx = -1;
+        spotlight.classList.remove('open');
+        milestoneItems.forEach((el) => el.classList.remove('selected-milestone'));
+      }
+
+      function openMilestoneSpotlight(idx) {
+        const safeIdx = (idx + milestoneData.length) % milestoneData.length;
+        const item = milestoneData[safeIdx];
+        activeMilestoneIdx = safeIdx;
+
+        // Ensure its phase is active if we're in single-phase view
+        const currentPhase = document.querySelector('.phase-pill[aria-pressed="true"]')?.dataset.phase;
+        if (currentPhase !== 'all' && currentPhase !== item.phase) {
+          selectPhase(item.phase, true);
+        }
+
+        milestoneItems.forEach((el) => {
+          el.classList.toggle('selected-milestone', Number(el.dataset.msIdx) === safeIdx);
+        });
+
+        spotlightMeta.textContent = item.window + ' · ' + item.num;
+        spotlightTitle.textContent = item.title;
+        spotlightDesc.textContent = item.desc;
+        spotlightDeliverable.textContent = item.deliverable;
+
+        spotlight.classList.remove('open');
+        void spotlight.offsetWidth;
+        spotlight.classList.add('open');
+      }
+
+      function selectPhase(phase, keepSpotlight) {
+        if (!keepSpotlight) closeSpotlight();
+
+        phasePills.forEach((btn) => {
+          btn.setAttribute('aria-pressed', btn.dataset.phase === phase ? 'true' : 'false');
+        });
+
+        const progressMap = { all: '100%', '1': '0%', '2': '50%', '3': '100%' };
+        timelineProgress.style.width = progressMap[phase] || '0%';
+        roadmapHint.textContent = hintCopy[phase] || '';
+
+        timelineNodes.forEach((node) => {
+          const n = Number(node.dataset.phase);
+          if (phase === 'all') {
+            node.classList.add('reached');
+            node.classList.remove('active');
+          } else {
+            const p = Number(phase);
+            node.classList.toggle('reached', n <= p);
+            node.classList.toggle('active', n === p);
+          }
+        });
+
+        roadmapGrid.classList.toggle('single-phase', phase !== 'all');
+
+        phaseCards.forEach((card) => {
+          if (phase === 'all') {
+            card.classList.remove('dimmed', 'highlighted', 'hidden-mobile');
+          } else {
+            const match = card.dataset.phaseCard === phase;
+            card.classList.remove('highlighted');
+            if (match) void card.offsetWidth;
+            card.classList.toggle('highlighted', match);
+            card.classList.toggle('dimmed', !match);
+            card.classList.toggle('hidden-mobile', !match);
+          }
+        });
+      }
+
+      phasePills.forEach((btn) => {
+        btn.addEventListener('click', () => selectPhase(btn.dataset.phase, false));
+      });
+
+      timelineNodes.forEach((node) => {
+        node.addEventListener('click', () => selectPhase(node.dataset.phase, false));
+      });
+
+      phaseCards.forEach((card) => {
+        card.addEventListener('click', () => {
+          const p = card.dataset.phaseCard;
+          const current = document.querySelector('.phase-pill[aria-pressed="true"]')?.dataset.phase;
+          if (current === 'all') selectPhase(p, false);
+        });
+      });
+
+      milestoneItems.forEach((item) => {
+        const handleSelect = (e) => {
+          e.stopPropagation();
+          const idx = Number(item.dataset.msIdx);
+          if (activeMilestoneIdx === idx) closeSpotlight();
+          else openMilestoneSpotlight(idx);
+        };
+        item.addEventListener('click', handleSelect);
+        item.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            handleSelect(e);
+          }
+        });
+      });
+
+      spotlightPrev.addEventListener('click', () => openMilestoneSpotlight(activeMilestoneIdx - 1));
+      spotlightNext.addEventListener('click', () => openMilestoneSpotlight(activeMilestoneIdx + 1));
+      spotlightClose.addEventListener('click', closeSpotlight);
+
+      // 5. Graph 1: Cycle Time Reduction interactivity
+      const cycleData = [
+        { label: 'Today (Baseline)', value: '~14 Days (Baseline)' },
+        { label: 'Day 30', value: '~10 Days (−29%)' },
+        { label: 'Day 60', value: '~7 Days (−50%)' },
+        { label: 'Day 90 Target', value: '4.5 Days (−68%)' }
+      ];
+      const cyclePoints = Array.from(document.querySelectorAll('.cycle-point'));
+      const cycleStepBtns = Array.from(document.querySelectorAll('.cycle-step-btn'));
+      const cycleReadout = document.getElementById('cycleReadout');
+
+      function selectCyclePoint(idx) {
+        const item = cycleData[idx];
+        if (!item) return;
+        cyclePoints.forEach((pt, i) => pt.classList.toggle('active', i === idx));
+        cycleStepBtns.forEach((btn, i) => btn.classList.toggle('active', i === idx));
+        cycleReadout.innerHTML = '<span>' + item.label + ':</span> <strong>' + item.value + '</strong>';
+      }
+
+      cyclePoints.forEach((pt) => {
+        const idx = Number(pt.dataset.cycleIdx);
+        pt.addEventListener('click', () => selectCyclePoint(idx));
+        pt.addEventListener('mouseenter', () => selectCyclePoint(idx));
+      });
+      cycleStepBtns.forEach((btn) => {
+        btn.addEventListener('click', () => selectCyclePoint(Number(btn.dataset.cycleIdx)));
+      });
+
+      // 6. Graph 2: 4-Track Parallel PLC Gantt Chart
+      // 12 weeks across the 90 days; staggered 4-week PLC cycles (Discovery -> Planning -> Execution -> Evaluation)
+      // At steady state (Weeks 5–12), 4 games run concurrently, each in a DIFFERENT PLC state!
+      const stageMeta = {
+        D: { name: 'Discovery', short: 'Disc', cls: 'stage-discovery', color: 'var(--plc-discovery)' },
+        P: { name: 'Planning', short: 'Plan', cls: 'stage-planning', color: 'var(--plc-planning)' },
+        X: { name: 'Execution', short: 'Exec', cls: 'stage-execution', color: 'var(--plc-execution)' },
+        E: { name: 'Evaluation', short: 'Eval', cls: 'stage-evaluation', color: 'var(--plc-evaluation)' }
+      };
+
+      // Each track has 12 week entries: null or { g: 'G1', s: 'D'|'P'|'X'|'E' }
+      const tracks = [
+        {
+          name: 'Track A',
+          sub: 'Lead & Cycle 1',
+          weeks: [
+            { g: 'G1', s: 'D' }, { g: 'G1', s: 'P' }, { g: 'G1', s: 'X' }, { g: 'G1', s: 'E' },
+            { g: 'G5', s: 'D' }, { g: 'G5', s: 'P' }, { g: 'G5', s: 'X' }, { g: 'G5', s: 'E' },
+            { g: 'G9', s: 'D' }, { g: 'G9', s: 'P' }, { g: 'G9', s: 'X' }, { g: 'G9', s: 'E' }
+          ]
+        },
+        {
+          name: 'Track B',
+          sub: 'Staggered +1w',
+          weeks: [
+            null, { g: 'G2', s: 'D' }, { g: 'G2', s: 'P' }, { g: 'G2', s: 'X' },
+            { g: 'G2', s: 'E' }, { g: 'G6', s: 'D' }, { g: 'G6', s: 'P' }, { g: 'G6', s: 'X' },
+            { g: 'G6', s: 'E' }, { g: 'G10', s: 'D' }, { g: 'G10', s: 'P' }, { g: 'G10', s: 'X' }
+          ]
+        },
+        {
+          name: 'Track C',
+          sub: 'Staggered +2w',
+          weeks: [
+            null, null, { g: 'G3', s: 'D' }, { g: 'G3', s: 'P' },
+            { g: 'G3', s: 'X' }, { g: 'G3', s: 'E' }, { g: 'G7', s: 'D' }, { g: 'G7', s: 'P' },
+            { g: 'G7', s: 'X' }, { g: 'G7', s: 'E' }, { g: 'G11', s: 'D' }, { g: 'G11', s: 'P' }
+          ]
+        },
+        {
+          name: 'Track D',
+          sub: 'Staggered +3w',
+          weeks: [
+            null, null, null, { g: 'G4', s: 'D' },
+            { g: 'G4', s: 'P' }, { g: 'G4', s: 'X' }, { g: 'G4', s: 'E' }, { g: 'G8', s: 'D' },
+            { g: 'G8', s: 'P' }, { g: 'G8', s: 'X' }, { g: 'G8', s: 'E' }, { g: 'G12', s: 'D' }
+          ]
+        }
+      ];
+
+      const ganttGrid = document.getElementById('ganttGrid');
+      const weekSelector = document.getElementById('weekSelector');
+      const snapshotStrip = document.getElementById('snapshotStrip');
+      let selectedWeek = 7; // 0-indexed -> Week 8 (steady-state 4 parallel tracks)
+
+      // Build week selector buttons (W4–W12 showcase full 4-track steady state, plus W1–W3 ramp-up)
+      [1, 4, 6, 8, 10, 12].forEach((wNum) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'week-btn';
+        btn.dataset.week = String(wNum - 1);
+        btn.textContent = 'W' + wNum;
+        btn.addEventListener('click', () => renderGanttWeek(wNum - 1));
+        weekSelector.appendChild(btn);
+      });
+
+      // Build static grid cells once
+      const corner = document.createElement('div');
+      corner.className = 'gantt-track-label';
+      corner.style.color = 'var(--ink-muted)';
+      corner.style.fontSize = '11.5px';
+      corner.textContent = 'TRACK / WEEK';
+      ganttGrid.appendChild(corner);
+
+      for (let w = 0; w < 12; w++) {
+        const head = document.createElement('div');
+        head.className = 'gantt-head-cell';
+        head.dataset.weekCol = String(w);
+        head.textContent = 'W' + (w + 1);
+        head.addEventListener('click', () => renderGanttWeek(w));
+        ganttGrid.appendChild(head);
+      }
+
+      tracks.forEach((tr) => {
+        const lbl = document.createElement('div');
+        lbl.className = 'gantt-track-label';
+        lbl.innerHTML = tr.name + '<span class="gantt-track-sub">' + tr.sub + '</span>';
+        ganttGrid.appendChild(lbl);
+
+        tr.weeks.forEach((cell, w) => {
+          const el = document.createElement('div');
+          el.dataset.weekCol = String(w);
+          if (!cell) {
+            el.className = 'gantt-cell empty';
+          } else {
+            const meta = stageMeta[cell.s];
+            el.className = 'gantt-cell ' + meta.cls;
+            el.textContent = cell.g + ' · ' + meta.short;
+            el.title = tr.name + ' · Week ' + (w + 1) + ': ' + cell.g + ' (' + meta.name + ')';
+            el.addEventListener('click', () => renderGanttWeek(w));
+          }
+          ganttGrid.appendChild(el);
+        });
+      });
+
+      function renderGanttWeek(weekIdx) {
+        selectedWeek = weekIdx;
+        // Highlight header & cells
+        ganttGrid.querySelectorAll('.gantt-head-cell').forEach((h) => {
+          h.classList.toggle('active-week', Number(h.dataset.weekCol) === weekIdx);
+        });
+        ganttGrid.querySelectorAll('.gantt-cell').forEach((c) => {
+          c.classList.toggle('active-col', !c.classList.contains('empty') && Number(c.dataset.weekCol) === weekIdx);
+        });
+        weekSelector.querySelectorAll('.week-btn').forEach((b) => {
+          b.classList.toggle('active', Number(b.dataset.week) === weekIdx);
+        });
+
+        // Update Live Snapshot Strip
+        snapshotStrip.innerHTML = '';
+        tracks.forEach((tr) => {
+          const item = tr.weeks[weekIdx];
+          const chip = document.createElement('div');
+          chip.className = 'snapshot-chip';
+          if (!item) {
+            chip.innerHTML =
+              '<span class="snapshot-track">' + tr.name + ' · W' + (weekIdx + 1) + '</span>' +
+              '<span class="snapshot-game" style="color: var(--ink-muted);">Ramping Up</span>' +
+              '<span class="snapshot-stage" style="color: var(--ink-muted);">IDE onboarding</span>';
+          } else {
+            const meta = stageMeta[item.s];
+            chip.innerHTML =
+              '<span class="snapshot-track">' + tr.name + ' · W' + (weekIdx + 1) + '</span>' +
+              '<span class="snapshot-game">Game #' + item.g.slice(1) + '</span>' +
+              '<span class="snapshot-stage" style="color: ' + meta.color + ';">' +
+                '<span class="plc-dot" style="background: ' + meta.color + ';"></span>' +
+                meta.name +
+              '</span>';
+          }
+          snapshotStrip.appendChild(chip);
+        });
+      }
+
+      renderGanttWeek(selectedWeek);
+
+      // 7. Graph 3: Ongoing Documentation -> Playbook Builder
+      const pbStages = Array.from(document.querySelectorAll('.pb-stage'));
+      const pbMeterFill = document.getElementById('pbMeterFill');
+      const pbMeterPct = document.getElementById('pbMeterPct');
+      const pbBanner = document.getElementById('pbBanner');
+
+      const pbInfo = {
+        '1': {
+          pct: '35%',
+          text: '<strong>Days 1–30 Foundation:</strong> Live process logging during the first 4 game builds captures real IDE &amp; workflow friction without slowing delivery.'
+        },
+        '2': {
+          pct: '70%',
+          text: '<strong>Days 31–60 Standardization:</strong> Recurring custom asks become reusable templates, and weekly AI retros lock prompt, art, and math quality standards.'
+        },
+        '3': {
+          pct: '100%',
+          text: '<strong>Day 90 Milestone:</strong> Every build, retro, and gate approval is synthesized into <strong>1 living Playbook</strong> so new producers and devs ramp in days, not weeks.'
+        }
+      };
+
+      function selectPbStage(stageNum) {
+        const data = pbInfo[stageNum];
+        if (!data) return;
+        pbStages.forEach((st) => st.classList.toggle('active', st.dataset.pbStage === stageNum));
+        pbMeterFill.style.width = data.pct;
+        pbMeterPct.textContent = data.pct;
+        pbBanner.innerHTML = '<span>' + data.text + '</span><span style="font-size: 12px; opacity: 0.78;">Click any stage above to inspect</span>';
+      }
+
+      pbStages.forEach((st) => {
+        st.addEventListener('click', () => selectPbStage(st.dataset.pbStage));
+        st.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            selectPbStage(st.dataset.pbStage);
+          }
+        });
+      });
+
+      // 8. Scroll vs Deck Presentation Mode
+      const btnScrollMode = document.getElementById('btnScrollMode');
+      const btnDeckMode = document.getElementById('btnDeckMode');
+      const deckPrev = document.getElementById('deckPrev');
+      const deckNext = document.getElementById('deckNext');
+      const deckDots = document.getElementById('deckDots');
+      const deckCounter = document.getElementById('deckCounter');
+      let currentSlide = 0;
+
+      sections.forEach((sec, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'deck-dot' + (idx === 0 ? ' active' : '');
+        dot.setAttribute('aria-label', 'Go to slide ' + (idx + 1));
+        dot.addEventListener('click', () => goToSlide(idx));
+        deckDots.appendChild(dot);
+      });
+
+      const dotButtons = Array.from(deckDots.querySelectorAll('.deck-dot'));
+
+      function goToSlide(index) {
+        currentSlide = Math.max(0, Math.min(sections.length - 1, index));
+        sections.forEach((sec, i) => sec.classList.toggle('deck-active', i === currentSlide));
+        dotButtons.forEach((dot, i) => dot.classList.toggle('active', i === currentSlide));
+        deckCounter.textContent = (currentSlide + 1) + ' / ' + sections.length;
+        deckPrev.disabled = currentSlide === 0;
+        deckNext.disabled = currentSlide === sections.length - 1;
+        const mainEl = document.getElementById('planMain');
+        if (mainEl) mainEl.scrollTop = 0;
+      }
+
+      function setMode(mode) {
+        const isDeck = mode === 'deck';
+        document.body.classList.toggle('deck-mode', isDeck);
+        btnScrollMode.setAttribute('aria-pressed', String(!isDeck));
+        btnDeckMode.setAttribute('aria-pressed', String(isDeck));
+        if (isDeck) {
+          const activeLink = document.querySelector('#desktopNav a.active');
+          const activeId = activeLink ? activeLink.getAttribute('href').slice(1) : 'overview';
+          const idx = sections.findIndex((s) => s.id === activeId);
+          goToSlide(idx >= 0 ? idx : 0);
+        } else {
+          updateScrollUI();
+        }
+      }
+
+      btnScrollMode.addEventListener('click', () => setMode('scroll'));
+      btnDeckMode.addEventListener('click', () => setMode('deck'));
+      deckPrev.addEventListener('click', () => goToSlide(currentSlide - 1));
+      deckNext.addEventListener('click', () => goToSlide(currentSlide + 1));
+
+      document.addEventListener('keydown', (e) => {
+        if (!document.body.classList.contains('deck-mode')) return;
+        if (e.key === 'ArrowRight') {
+          e.preventDefault();
+          goToSlide(currentSlide + 1);
+        } else if (e.key === 'ArrowLeft') {
+          e.preventDefault();
+          goToSlide(currentSlide - 1);
+        } else if (e.key === 'Escape') {
+          setMode('scroll');
+        }
+      });
+
+      // Touch swipe support in Deck mode
+      let touchStartX = 0;
+      let touchStartY = 0;
+      document.addEventListener('touchstart', (e) => {
+        if (!document.body.classList.contains('deck-mode')) return;
+        touchStartX = e.changedTouches[0].screenX;
+        touchStartY = e.changedTouches[0].screenY;
+      }, { passive: true });
+
+      document.addEventListener('touchend', (e) => {
+        if (!document.body.classList.contains('deck-mode')) return;
+        const dx = e.changedTouches[0].screenX - touchStartX;
+        const dy = e.changedTouches[0].screenY - touchStartY;
+        if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+          if (dx < 0) goToSlide(currentSlide + 1);
+          else goToSlide(currentSlide - 1);
+        }
+      }, { passive: true });
+
+      // 9. Copy Email button
+      const btnCopy = document.getElementById('btnCopyEmail');
+      const copyLabel = document.getElementById('copyLabel');
+      btnCopy.addEventListener('click', async () => {
+        const email = 'alon.askarov@gmail.com';
+        try {
+          await navigator.clipboard.writeText(email);
+        } catch (_) {
+          const ta = document.createElement('textarea');
+          ta.value = email;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+        }
+        btnCopy.classList.add('copied');
+        copyLabel.textContent = 'Copied!';
+        setTimeout(() => {
+          btnCopy.classList.remove('copied');
+          copyLabel.textContent = 'Copy Email';
+        }, 2000);
+      });
+
+      // 10. Print / PDF button
+      document.getElementById('btnPrint').addEventListener('click', () => {
+        const wasDeck = document.body.classList.contains('deck-mode');
+        if (wasDeck) setMode('scroll');
+        window.print();
+      });
+    })();
+  </script>
+</body>
+</html>
